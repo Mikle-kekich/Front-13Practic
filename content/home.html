@@ -1,0 +1,11 @@
+<h1>Мои Заметки</h1>
+<div style="margin-bottom: 20px;">
+    <button id="btn-subscribe" class="button primary">🔔 Включить уведомления</button>
+    <button id="btn-unsubscribe" class="button error" style="display: none;">🔕 Отключить уведомления</button>
+</div>
+<form id="note-form" class="row">
+    <input class="col-6" type="text" id="note-input" placeholder="Введите заметку" required>
+    <input class="col-4" type="datetime-local" id="note-reminder">
+    <button class="col-2" type="submit">Добавить</button>
+</form>
+<ul id="notes-list" style="margin-top: 20px;"></ul>
